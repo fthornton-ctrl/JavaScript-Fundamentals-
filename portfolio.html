@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A learning portfolio documenting IT skills, project work, and next steps.">
+  <title>Learning Portfolio | My IT Learning Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html" aria-current="page">Learning Portfolio</a>
+      </nav>
+      <p class="eyebrow">Capstone Portfolio Draft</p>
+      <h1>My Learning Portfolio</h1>
+      <p>This page documents the IT skills I am practicing, the projects I have completed, and the goals guiding my next steps.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="about-heading">
+      <h2 id="about-heading">About This Portfolio</h2>
+      <p>My IT Learning Hub is a place to organize learning goals and practice the fundamentals of web development. This portfolio shows how I use HTML to structure information, CSS to create a responsive layout, and JavaScript to make a page interactive.</p>
+      <p>The goal is to build practical skills through small, testable projects and to improve each project through feedback and revision.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills in Practice</h2>
+      <div class="portfolio-grid">
+        <article class="skill-card">
+          <h3>HTML</h3>
+          <p>Use semantic elements, clear headings, labels, and navigation to organize accessible page content.</p>
+        </article>
+        <article class="skill-card">
+          <h3>CSS</h3>
+          <p>Apply consistent spacing, readable colors, visible focus styles, and responsive layouts for different screen sizes.</p>
+        </article>
+        <article class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Respond to user events, update the DOM, validate form entries, and handle asynchronous API responses.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Project Work</h2>
+      <article class="project-entry">
+        <h3>IT Learning Hub</h3>
+        <p><strong>Purpose:</strong> Create a welcoming place to practice technical skills and interact with learning content.</p>
+        <p><strong>Features:</strong> Study tips, expandable information, a personalized welcome, an accessible contact form, an interactive skills list, and a programming-fact API request.</p>
+        <p><strong>What I practiced:</strong> Semantic HTML, responsive CSS, DOM selection and events, client-side validation, and error handling.</p>
+      </article>
+      <article class="project-entry">
+        <h3>Capstone Portfolio Draft</h3>
+        <p><strong>Purpose:</strong> Present learning goals and project work across two connected pages.</p>
+        <p><strong>Next improvement:</strong> Run a WAVE accessibility check on both pages, address any reported issues, and revise the portfolio after peer feedback.</p>
+      </article>
+    </section>
+
+    <section class="panel" aria-labelledby="goals-heading">
+      <h2 id="goals-heading">Learning Goals</h2>
+      <ul class="goal-list">
+        <li>Build confidence creating multi-page websites with consistent navigation.</li>
+        <li>Check accessibility with keyboard navigation and the WAVE evaluation tool.</li>
+        <li>Practice writing JavaScript that gives clear feedback and handles errors gracefully.</li>
+        <li>Use peer review to identify improvements and document revisions.</li>
+      </ul>
+      <button id="goal-button" type="button" aria-controls="goal-note" aria-expanded="false">Show My Next Step</button>
+      <p id="goal-note" class="feedback" hidden>My next step is to test both pages on mobile and desktop, run the WAVE check, and record the changes I make from peer feedback.</p>
+    </section>
+
+    <footer>
+      <p>Return to the <a href="index.html">IT Learning Hub home page</a> to try the interactive study tools.</p>
+    </footer>
+  </main>
+</body>
+</html>

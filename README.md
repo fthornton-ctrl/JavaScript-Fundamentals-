@@ -1,20 +1,23 @@
-# JavaScript Milestone 3: Accessible Form Validation
+# My IT Learning Hub — Capstone Portfolio Draft
 
-## Project files
-- `index.html` — page layout and accessible contact form.
-- `styles.css` — responsive styles, visible keyboard focus, and validation states.
-- `script.js` — DOM interactions, client-side validation, and the API request.
+## Files
+- `index.html` — home page with study tools, form validation, skills list, and API interaction.
+- `portfolio.html` — second complete page documenting skills, project work, and learning goals.
+- `styles.css` — shared responsive styles and accessible focus/navigation styling.
+- `script.js` — home page interactions and form validation.
+- `portfolio.js` — working show/hide interaction on the portfolio page.
 
-## Included assignment requirements
-- Four required form fields: name, email, topic, and message. Each has a connected label.
-- Submit handling uses `event.preventDefault()`.
-- Required-field and email-format errors are rendered beside fields in the DOM.
-- Field errors clear as users correct their entries.
-- The form provides a success message and does not send/store submitted data.
-- Bonus API button uses `fetch()`, checks `response.ok`, handles errors with `catch`, and displays the returned fact in the DOM.
-- Existing page interactions (study tip, show/hide details, personalization, and add/remove skills) remain available.
+## Run locally
+Keep all five files in the same folder and open `index.html` in a browser. Use the navigation links to move between the two pages. The programming-fact API on the home page requires an internet connection.
 
-## Run and submit
-Open `index.html` in a browser. The API bonus requires an internet connection and may be affected by the public API's availability or browser CORS policy.
+## GitHub Pages
+1. Create or open your GitHub repository.
+2. Upload all five files to the repository root.
+3. Commit the changes to the `main` branch.
+4. Open **Settings → Pages**.
+5. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
+6. Wait for GitHub Pages to publish and open the URL shown in Pages settings.
+7. Test both the home page and `portfolio.html` on desktop and mobile, then submit the live URL.
 
-For GitHub Pages, upload `index.html`, `styles.css`, `script.js`, and `README.md` to the repository root, then enable Pages from the `main` branch and `/(root)`.
+## Accessibility check
+Run WAVE on both the published home page and portfolio page. The source includes semantic landmarks, associated form labels, live validation messages, keyboard focus styles, and descriptive navigation. Review and fix any issues reported by WAVE before submitting; a zero-error result cannot be guaranteed without testing the deployed pages in WAVE.
