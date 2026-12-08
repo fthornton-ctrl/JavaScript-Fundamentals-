@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Faith Thornton — Personal portfolio and IT Learning Hub documenting web development skills, projects, and learning goals.">
+  <title>Faith Thornton | Home &amp; IT Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="pages/projects.html">Projects &amp; Work</a>
+        <a href="pages/about.html">About &amp; Contact</a>
+      </nav>
+      <p class="eyebrow">Faith Thornton &bull; Personal Portfolio</p>
+      <h1>Faith Thornton's IT Learning Hub</h1>
+      <p class="subtitle">Welcome to my personal portfolio. Explore my learning goals, interact with live JavaScript tools, and review my web development work across HTML, CSS, and JavaScript.</p>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="panel" aria-labelledby="welcome-heading">
+      <h2 id="welcome-heading">Daily Study Tip</h2>
+      <p id="welcome-message">Select the button to receive a practical programming study tip.</p>
+      <button id="tip-button" type="button">Show a Study Tip</button>
+    </section>
+
+    <section class="panel" aria-labelledby="details-heading">
+      <h2 id="details-heading">Why Practice IT Skills?</h2>
+      <p>Regular hands-on practice builds confidence with semantic markup, responsive layouts, and problem-solving.</p>
+      <button id="details-button" type="button" aria-expanded="false" aria-controls="extra-details">
+        Show More Information
+      </button>
+      <div id="extra-details" class="extra-details" hidden>
+        <p>Start with a clear requirement, build a clean structure, test across viewports, audit for accessibility, and document every revision. Repeating this cycle turns fundamentals into production-ready skills.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="personalize-heading">
+      <h2 id="personalize-heading">Personalize Your Visit</h2>
+      <label for="name-input" class="field-label">Enter your name:</label>
+      <input id="name-input" type="text" placeholder="Type your name" autocomplete="name">
+      <p id="name-feedback" class="feedback" aria-live="polite">Your page will respond as you type.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Interactive Technical Skills Tracker</h2>
+      <p>Add skills you are currently practicing, or select Remove beside a skill to update the list.</p>
+      <form id="skill-form">
+        <label for="skill-input" class="field-label">New skill:</label>
+        <div class="input-row">
+          <input id="skill-input" type="text" placeholder="Example: Responsive CSS Grid" autocomplete="off">
+          <button type="submit">Add Skill</button>
+        </div>
+      </form>
+      <ul id="skills-list">
+        <li><span>Semantic HTML5 &amp; Accessibility</span><button class="remove-button" type="button" aria-label="Remove Semantic HTML5 and Accessibility">Remove</button></li>
+        <li><span>Responsive CSS &amp; Media Queries</span><button class="remove-button" type="button" aria-label="Remove Responsive CSS and Media Queries">Remove</button></li>
+        <li><span>Vanilla JavaScript &amp; DOM Events</span><button class="remove-button" type="button" aria-label="Remove Vanilla JavaScript and DOM Events">Remove</button></li>
+      </ul>
+      <p id="list-status" class="feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="api-heading">
+      <h2 id="api-heading">Quick IT &amp; Tech Fact</h2>
+      <p>Fetch a random fact from a public REST API with built-in error handling.</p>
+      <button id="fact-button" type="button">Get a Random Fact</button>
+      <p id="fact-result" class="feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Faith Thornton. View my <a href="pages/projects.html">Projects &amp; Work</a> or reach out via <a href="pages/about.html">About &amp; Contact</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
