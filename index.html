@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | IT Portfolio &amp; Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">IT Learning Hub</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero panel" aria-labelledby="hero-heading">
+      <p class="eyebrow">Web Development &amp; IT Portfolio</p>
+      <h1 id="hero-heading">Building Accessible, User-Centered Web Solutions</h1>
+      <p class="lead">Welcome to my personal IT portfolio. Explore my hands-on web development projects, interactive JavaScript tools, and technical learning journey.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="projects.html">View My Projects</a>
+        <a class="btn-secondary" href="about.html">Get in Touch</a>
+      </div>
+    </section>
+
+    <div class="grid-two">
+      <section class="panel" aria-labelledby="welcome-heading">
+        <h2 id="welcome-heading">Daily Study Tip</h2>
+        <p id="welcome-message" aria-live="polite">Select the button below to cycle through practical IT study strategies.</p>
+        <button id="tip-button" type="button">Show a Study Tip</button>
+      </section>
+
+      <section class="panel" aria-labelledby="personalize-heading">
+        <h2 id="personalize-heading">Personalize Your Visit</h2>
+        <label for="name-input">Enter your name:</label>
+        <input id="name-input" type="text" placeholder="Type your name" autocomplete="given-name">
+        <p id="name-feedback" class="feedback" aria-live="polite">Your page will respond as you type.</p>
+      </section>
+    </div>
+
+    <section class="panel" aria-labelledby="focus-heading">
+      <h2 id="focus-heading">Core Technical Focus Areas</h2>
+      <div class="grid-three">
+        <article class="card">
+          <h3>Semantic HTML5</h3>
+          <p>Structuring documents with meaningful landmarks and logical heading hierarchies for screen readers and search engines.</p>
+        </article>
+        <article class="card">
+          <h3>Responsive CSS3</h3>
+          <p>Designing fluid layouts with Flexbox, CSS Grid, and targeted media queries that adapt cleanly from 320px to 1200px+.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible JavaScript</h3>
+          <p>Creating dynamic DOM interactions and client-side form validation that remain 100% operable via keyboard.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 IT Learning Hub Portfolio. Built with semantic HTML, responsive CSS, and accessible JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>

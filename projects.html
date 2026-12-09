@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | IT Portfolio &amp; Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">IT Learning Hub</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="panel" aria-labelledby="projects-heading">
+      <p class="eyebrow">Featured Work</p>
+      <h1 id="projects-heading">Projects &amp; Technical Labs</h1>
+      <p>A collection of web development and IT problem-solving projects built with an emphasis on usability, clean code, and WCAG AA accessibility.</p>
+
+      <div class="grid-three">
+        <article class="card">
+          <h2>Accessible Form Validator</h2>
+          <p>Client-side validation engine that checks required fields and email formatting in real time without intrusive browser alerts.</p>
+          <h3>Key Technologies</h3>
+          <p>HTML5 Constraint API, Vanilla JS, ARIA Live Regions</p>
+        </article>
+
+        <article class="card">
+          <h2>Responsive IT Study Hub</h2>
+          <p>A multi-device dashboard allowing learners to track technical skills and toggle study resources seamlessly across mobile and desktop.</p>
+          <h3>Key Technologies</h3>
+          <p>CSS Grid, Flexbox, DOM Manipulation</p>
+        </article>
+
+        <article class="card">
+          <h2>WCAG Contrast &amp; Audit Checklist</h2>
+          <p>Documentation and testing workflow verifying zero WAVE errors and 4.5:1+ color contrast ratios across web templates.</p>
+          <h3>Key Technologies</h3>
+          <p>WAVE Evaluation Tool, DevTools, Semantic HTML</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="details-heading">
+      <h2 id="details-heading">Development Methodology</h2>
+      <p>Every project follows an iterative workflow centered on testing and accessibility verification.</p>
+      <button id="details-button" type="button" aria-expanded="false" aria-controls="extra-details">
+        Show More Information
+      </button>
+      <div id="extra-details" class="extra-details" hidden>
+        <h3>Four-Step Practice Cycle</h3>
+        <p>Start with a small goal, test your work across 320px and 1200px viewports, review WAVE and console diagnostics, and document what you learned. Repeating this process strengthens technical reliability over time.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Interactive Technical Skills Tracker</h2>
+      <p>Add skills you want to practice or review. Select Remove beside any skill to delete it from the list.</p>
+      <form id="skill-form">
+        <label for="skill-input">New skill:</label>
+        <div class="input-row">
+          <input id="skill-input" type="text" placeholder="Example: Git &amp; GitHub" autocomplete="off">
+          <button type="submit">Add Skill</button>
+        </div>
+      </form>
+      <ul id="skills-list">
+        <li><span>Semantic HTML5</span><button class="remove-button" type="button" aria-label="Remove Semantic HTML5">Remove</button></li>
+        <li><span>Responsive CSS3</span><button class="remove-button" type="button" aria-label="Remove Responsive CSS3">Remove</button></li>
+        <li><span>JavaScript DOM &amp; Events</span><button class="remove-button" type="button" aria-label="Remove JavaScript DOM &amp; Events">Remove</button></li>
+      </ul>
+      <p id="list-status" class="feedback" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 IT Learning Hub Portfolio. Built with semantic HTML, responsive CSS, and accessible JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
